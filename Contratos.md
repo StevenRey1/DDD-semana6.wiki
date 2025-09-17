@@ -22,7 +22,7 @@
  "data":
  {
     "tipoEvento": "venta_creada",
-    "id_evento":"222e4567-e89b-12d3-a456-98546546544", // Opcional
+    "id_evento":"222e4567-e89b-12d3-a456-98546546544",
     "idReferido": "123e4567-e89b-12d3-a456-426614174004",
     "idSocio": "123e4567-e89b-12d3-a456-426614174004",
     "monto": 150.50,
