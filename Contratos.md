@@ -18,6 +18,7 @@
 ```json
 {
  "comando":"Iniciar | Cancelar",
+ "idTransaction": "222e4567-e89b-12d3-a456-98546546544", // Opcional
  "data":
  {
     "tipoEvento": "venta_creada",
@@ -60,6 +61,7 @@
 - **Estructura:**
 ```json
 {   
+    "idTransaction": "222e4567-e89b-12d3-a456-98546546544",
     "idEvento": "uuid",
     "tipoEvento": "venta_creada",
     "idReferido": "123e4567-e89b-12d3-a456-426614174004",
@@ -91,6 +93,7 @@
 ```json
 {
  "comando":"Iniciar | Cancelar",
+ "idTransaction": "222e4567-e89b-12d3-a456-98546546544", // Opcional
  "data":
  {   
     "idEvento": "uuid",
@@ -133,6 +136,7 @@
 - **ReferidoProcesado**
 ```json
 {
+  "idTransaction": "222e4567-e89b-12d3-a456-98546546544",
   "idEvento": "uuid",
   "idSocio": "uuid",
   "monto": 123.45,
@@ -165,7 +169,8 @@
 - **Request:**
 ```json
 {
- "comando":"Iniciar | Cancelar",
+ "comando":"Iniciar | Cancelar",  
+ "idTransaction": "222e4567-e89b-12d3-a456-98546546544", // Opcional
  "data":
  {
   "idEvento": "uuid",
@@ -184,6 +189,7 @@
 - **Response (200):**
 ```json
 {
+  "idTransaction": "222e4567-e89b-12d3-a456-98546546544",
   "idPago": "uuid",
   "idSocio": "uuid",
   "pago": 123.45,
@@ -197,6 +203,7 @@
 - **PagoProcesado**
 ```json
 {
+  "idTransaction": "222e4567-e89b-12d3-a456-98546546544",
   "idPago": "uuid",
   "idEvento": "uuid",
   "idSocio": "uuid",
