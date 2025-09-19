@@ -22,7 +22,7 @@
  "data":
  {
     "tipoEvento": "venta_creada",
-    "id_evento":"222e4567-e89b-12d3-a456-98546546544",
+    "idEvento":"222e4567-e89b-12d3-a456-98546546544",
     "idReferido": "123e4567-e89b-12d3-a456-426614174004",
     "idSocio": "123e4567-e89b-12d3-a456-426614174004",
     "monto": 150.50,
@@ -47,7 +47,7 @@
       "idReferido": "123e4567-e89b-12d3-a456-426614174004",
       "monto": 150.50,
       "fechaEvento": "2025-09-09T20:00:00Z",
-      "estado_evento": "pagado"
+      "estadoEvento": "pagado"
       "ganancia": 10.0
     },
     ...
@@ -67,7 +67,7 @@
     "idReferido": "123e4567-e89b-12d3-a456-426614174004",
     "idSocio": "123e4567-e89b-12d3-a456-426614174004",
     "monto": 150.50,
-    "estado_evento": "pendiente | rechazado | pago_completado",
+    "estadoEvento": "pendiente | rechazado | pago_completado",
     "fechaEvento": "2025-09-09T20:00:00Z"
 }
 ```
@@ -100,7 +100,7 @@
     "tipoEvento": "venta_creada",
     "idReferido": "123e4567-e89b-12d3-a456-426614174004",
     "monto": 150.50,
-    "estado_evento": "pendiente",
+    "estadoEvento": "pendiente",
     "fechaEvento": "2025-09-09T20:00:00Z"
  }
 }
@@ -122,7 +122,7 @@
       "idReferido": "uuid",
       "tipoEvento": "venta_creada",
       "monto": 150.50,
-      "estado_evento": "pendiente",
+      "estadoEvento": "pendiente",
       "fechaEvento": "2025-09-09T20:00:00Z",
     },
     ...
@@ -140,7 +140,7 @@
   "idEvento": "uuid",
   "idSocio": "uuid",
   "monto": 123.45,
-  "estado_referido": "confirmado | rechazado",
+  "estadoReferido": "confirmado | rechazado",
   "fechaEvento": "2025-09-09T20:00:00Z"
 }
 ```
@@ -193,7 +193,7 @@
   "idPago": "uuid",
   "idSocio": "uuid",
   "pago": 123.45,
-  "estado_pago": "solicitado | completado | rechazado",
+  "estadoPago": "solicitado | completado | rechazado",
   "fechaPago": "2025-09-09T20:00:00Z",
 }
 ```
@@ -208,7 +208,7 @@
   "idEvento": "uuid",
   "idSocio": "uuid",
   "monto": 123.45,
-  "estado_pago": "solicitado | completado | rechazado",
+  "estadoPago": "solicitado | completado | rechazado",
   "fechaPago": "2025-09-09T20:00:00Z"
 }
 ```
